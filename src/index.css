@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-error: #ba1a1a;
+  --color-background: #f9f9fc;
+  --color-surface-dim: #dadadc;
+  --color-tertiary-fixed-dim: #c7c6c5;
+  --color-surface-variant: #e2e2e5;
+  --color-on-surface: #1a1c1e;
+  --color-surface-container-highest: #e2e2e5;
+  --color-surface-bright: #f9f9fc;
+  --color-on-secondary: #ffffff;
+  --color-on-background: #1a1c1e;
+  --color-on-tertiary-fixed-variant: #464746;
+  --color-secondary-fixed: #ffdea5;
+  --color-on-tertiary: #ffffff;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-tertiary-fixed: #1a1c1b;
+  --color-on-primary-fixed-variant: #004786;
+  --color-on-secondary-container: #785a1a;
+  --color-secondary-fixed-dim: #e9c176;
+  --color-primary-fixed-dim: #a6c8ff;
+  --color-secondary-container: #fed488;
+  --color-primary: #003567;
+  --color-on-tertiary-container: #bdbcbb;
+  --color-surface-container-low: #f3f3f6;
+  --color-tertiary-fixed: #e3e2e0;
+  --color-on-error: #ffffff;
+  --color-primary-container: #004c8f;
+  --color-on-secondary-fixed-variant: #5d4201;
+  --color-inverse-on-surface: #f0f0f3;
+  --color-on-primary-fixed: #001c3b;
+  --color-outline-variant: #c2c6d2;
+  --color-error-container: #ffdad6;
+  --color-primary-fixed: #d5e3ff;
+  --color-tertiary-container: #4b4c4b;
+  --color-tertiary: #343534;
+  --color-on-primary: #ffffff;
+  --color-surface-tint: #255fa3;
+  --color-surface-container: #eeeef0;
+  --color-on-surface-variant: #424750;
+  --color-outline: #727782;
+  --color-on-error-container: #93000a;
+  --color-inverse-primary: #a6c8ff;
+  --color-surface-container-high: #e8e8ea;
+  --color-on-secondary-fixed: #261900;
+  --color-on-primary-container: #94beff;
+  --color-secondary: #775a19;
+  --color-surface: #f9f9fc;
+  --color-inverse-surface: #2f3133;
+  --color-bank-red: #ed1c24;
+  --color-bank-navy: #004c8f;
+  
+  --spacing-margin-mobile: 16px;
+  --spacing-gutter: 24px;
+  --spacing-container-max: 1280px;
+  --spacing-margin-desktop: 64px;
+  --spacing-unit: 4px;
+}
+
+@utility text-body-md { font-size: 16px; line-height: 24px; font-weight: 400; }
+@utility text-headline-md { font-size: 24px; line-height: 32px; letter-spacing: 0.01em; font-weight: 500; }
+@utility text-display-lg { font-size: 48px; line-height: 56px; letter-spacing: 0.02em; font-weight: 600; }
+@utility text-display-lg-mobile { font-size: 36px; line-height: 44px; letter-spacing: 0.02em; font-weight: 600; }
+@utility text-body-lg { font-size: 18px; line-height: 28px; font-weight: 400; }
+@utility text-headline-lg { font-size: 32px; line-height: 40px; letter-spacing: 0.01em; font-weight: 600; }
+@utility text-label-md { font-size: 12px; line-height: 16px; font-weight: 500; }
+@utility text-label-lg { font-size: 14px; line-height: 20px; letter-spacing: 0.05em; font-weight: 600; }
+
+@utility font-body-md { font-family: "Inter", sans-serif; }
+@utility font-headline-md { font-family: "Inter", sans-serif; }
+@utility font-display-lg { font-family: "Inter", sans-serif; }
+@utility font-display-lg-mobile { font-family: "Inter", sans-serif; }
+@utility font-body-lg { font-family: "Inter", sans-serif; }
+@utility font-headline-lg { font-family: "Inter", sans-serif; }
+@utility font-label-md { font-family: "Inter", sans-serif; }
+@utility font-label-lg { font-family: "Inter", sans-serif; }
